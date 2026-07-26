@@ -5,7 +5,6 @@ import {
   CHECK_ITEMS,
   FREE_SHINDAN_URL,
   NEXT_ACTIONS,
-  SANKATSU_URL,
   SKILL_CARDS,
   STEP1_QUESTIONS,
 } from "@/lib/data";
@@ -220,34 +219,18 @@ export function Result({
         </div>
       </div>
 
-      {/* サンカツ＋への案内 */}
+      {/* 無料診断への案内 */}
       <div className="mt-10 rounded-xl2 border border-green/30 bg-green-soft/40 p-6">
-        <h2 className="text-lg font-bold text-ink">
-          経験は見つかったけれど、次の一歩を一人で決められない方へ
-        </h2>
+        <h2 className="text-lg font-bold text-ink">まだ方向性が決めきれない方へ</h2>
         <p className="mt-3 text-[15px] leading-relaxed text-ink">
-          棚卸しをすると、自分の中に材料があることは分かっても、“どれを使えばいいのか”“誰に届けるのか”“何から試すのか”で迷うことがあります。
+          棚卸しをしても、“どれを使えばいいのか”“誰に届けるのか”“何から試すのか”で迷うことがあります。今の自分に合いそうな方向性を知りたい方は、無料診断も試してみてください。
         </p>
-        <p className="mt-3 text-[15px] leading-relaxed text-ink">
-          サンカツ＋では、経験の棚卸しだけで終わらず、自分に合うテーマを選び、無理なく動く時間を作り、発信や小さなサービスとして形にするところまで順番に進めます。
-        </p>
-        <p className="mt-3 text-[15px] leading-relaxed text-ink">
-          一人で考えていると止まりそうな方、自分の場合は何から始めればいいか整理したい方は、詳細をご覧ください。
-        </p>
-        <div className="mt-5 space-y-3">
-          <a
-            href={SANKATSU_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="block w-full rounded-full bg-green px-6 py-3.5 text-center text-base font-semibold text-white shadow-soft transition hover:bg-green-deep"
-          >
-            サンカツ＋の詳細を見る
-          </a>
+        <div className="mt-5">
           <a
             href={FREE_SHINDAN_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="block w-full rounded-full border border-line bg-card px-6 py-3 text-center text-base font-medium text-ink transition hover:bg-beige-soft"
+            className="block w-full rounded-full bg-green px-6 py-3.5 text-center text-base font-semibold text-white shadow-soft transition hover:bg-green-deep"
           >
             まだ方向性が分からない方は無料診断へ
           </a>

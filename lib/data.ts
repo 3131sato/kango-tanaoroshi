@@ -1,6 +1,5 @@
 // アプリ内で使う静的コンテンツ（文言・選択肢）をまとめて管理する
 
-export const SANKATSU_URL = "#"; // サンカツ＋の詳細ページURL（後から設定）
 export const FREE_SHINDAN_URL = "https://sankatsu-diagnosis.vercel.app/";
 
 // STEP1 の質問
